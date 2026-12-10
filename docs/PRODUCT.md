@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate a plain-English receipt of mint authorities, supply, metadata, and risks.
+Turn `key: value` lines about a token into a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not read mints or authorities, assess risk or write a prose receipt.
 
 ## User flow
 
